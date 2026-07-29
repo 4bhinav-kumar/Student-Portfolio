@@ -1,0 +1,2 @@
+Project Name: Student Portfolio
+DEscriptiion: A basic web portfolio project demonstrating Git version control, HTML presentation, and Python data visualisation.
